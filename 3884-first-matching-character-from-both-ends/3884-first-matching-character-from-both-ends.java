@@ -1,5 +1,18 @@
 class Solution {
     public int firstMatchingIndex(String s) {
-        return IntStream.rangeClosed(0, s.length() / 2).filter(i -> s.charAt(i) == s.charAt(s.length() - i - 1)).findFirst().orElse(-1);
+       
+        int left =0;
+        int right = s.length()-1;
+
+
+        while(left <= right){
+            if(s.charAt(left) == s.charAt(right)){
+                return left;
+            }
+
+            left++;
+            right--;
+        }
+        return -1;
     }
 }
