@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/arghyaroy331/Daily-Coding/tree/master/0128-longest-consecutive-sequence) |
 | [1202-smallest-string-with-swaps](https://github.com/arghyaroy331/Daily-Coding/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/arghyaroy331/Daily-Coding/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/arghyaroy331/Daily-Coding/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/arghyaroy331/Daily-Coding/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/arghyaroy331/Daily-Coding/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/arghyaroy331/Daily-Coding/tree/master/0053-maximum-subarray) |
+| [0128-longest-consecutive-sequence](https://github.com/arghyaroy331/Daily-Coding/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/arghyaroy331/Daily-Coding/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/arghyaroy331/Daily-Coding/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/arghyaroy331/Daily-Coding/tree/master/0169-majority-element) |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/arghyaroy331/Daily-Coding/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/arghyaroy331/Daily-Coding/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/arghyaroy331/Daily-Coding/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/arghyaroy331/Daily-Coding/tree/master/0169-majority-element) |
